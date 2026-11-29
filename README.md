@@ -7,6 +7,9 @@
 
 ### RESEARCH
 
+**dementia research** — UW-Madison ·  
+In progress.
+
 **surgical ai & robotics** — science deployment ·  
 Developing deep annotation pipelines for robotic and laparoscopic surgical videos. Working on computer vision workflows for anatomy, instrument, action, and procedural phase recognition, with an interest in vision-language models and surgical foundation models.
 
