@@ -7,7 +7,7 @@
 
 ### RESEARCH
 
-**dementia research** — uw-madison, prabhakaran lab and independent study - uw-madison, veltan lab·  
+**dementia research** — uw-madison, prabhakaran lab and independent study - uw-madison, veltan lab ·  
 In progress.
 
 **surgical ai & robotics** — science deployment ·  
